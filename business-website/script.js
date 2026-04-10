@@ -8,30 +8,37 @@ if (hamburger) {
     });
 }
 
+// Close mobile menu when clicking a link
+document.querySelectorAll('.nav-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+    });
+});
+
 // Contact form handler
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
     contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         
+        // Get form data
         const formData = {
             name: document.getElementById('name').value,
             email: document.getElementById('email').value,
-            phone: document.getElementById('phone').value,
-            service: document.getElementById('service').value,
+            phone: document.getElementById('phone').value || 'Not provided',
+            subject: document.getElementById('subject').value,
             message: document.getElementById('message').value,
-            timestamp: new Date().toISOString()
+            timestamp: new Date().toLocaleString()
         };
         
-        // Store in localStorage (for demo)
-        let messages = JSON.parse(localStorage.getItem('contactMessages') || '[]');
+        // Store in localStorage (for demo purposes)
+        let messages = JSON.parse(localStorage.getItem('cafeContactMessages') || '[]');
         messages.push(formData);
-        localStorage.setItem('contactMessages', JSON.stringify(messages));
+        localStorage.setItem('cafeContactMessages', JSON.stringify(messages));
         
         // Show success message
         const statusDiv = document.getElementById('formStatus');
-        statusDiv.innerHTML = '<p style="color: green;">✅ Thank you! We will get back to you soon.</p>';
-        statusDiv.style.color = 'green';
+        statusDiv.innerHTML = '<p style="color: green; background: #D4F9D4; padding: 10px; border-radius: 5px;">✅ Thank you for your message! We\'ll get back to you within 24 hours.</p>';
         
         // Reset form
         contactForm.reset();
@@ -40,6 +47,9 @@ if (contactForm) {
         setTimeout(() => {
             statusDiv.innerHTML = '';
         }, 5000);
+        
+        // Optional: Log to console for debugging
+        console.log('Form submitted:', formData);
     });
 }
 
@@ -52,4 +62,27 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             target.scrollIntoView({ behavior: 'smooth' });
         }
     });
+});
+
+// Add animation on scroll
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+        }
+    });
+}, observerOptions);
+
+// Observe elements for animation
+document.querySelectorAll('.feature, .product-card, .testimonial, .menu-item').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'all 0.6s ease-out';
+    observer.observe(el);
 });

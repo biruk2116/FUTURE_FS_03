@@ -1,13 +1,12 @@
-
-### **1. business-website/index.html** (Homepage)
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="[Business Name] - Your trusted local business serving the community since [year]">
-    <title>[Business Name] | Home</title>
+    <meta name="description" content="Java Bliss Cafe - Premium coffee, fresh pastries, and cozy atmosphere in the heart of downtown. Visit us for the best coffee experience.">
+    <meta name="keywords" content="coffee shop, cafe, best coffee, fresh pastries, downtown cafe">
+    <meta name="author" content="Java Bliss Cafe">
+    <title>Java Bliss Cafe | Premium Coffee & Fresh Pastries</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,12 +14,12 @@
         <nav class="navbar">
             <div class="container">
                 <div class="logo">
-                    <h1>[Business Name]</h1>
+                    <h1>☕ Java Bliss Cafe</h1>
                 </div>
                 <ul class="nav-menu">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
+                    <li><a href="menu.html">Menu</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
                 <div class="hamburger">
@@ -34,43 +33,112 @@
     
     <main>
         <section class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h1>Welcome to [Business Name]</h1>
-                    <p>Your trusted partner for [service/product] in [city name]</p>
-                    <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+            <div class="hero-overlay">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Welcome to Java Bliss Cafe</h1>
+                        <p>Where every cup tells a story ✨</p>
+                        <p class="hero-tagline">Premium coffee • Fresh pastries • Cozy atmosphere</p>
+                        <a href="menu.html" class="btn btn-primary">View Our Menu →</a>
+                        <a href="contact.html" class="btn btn-secondary">Visit Us</a>
+                    </div>
                 </div>
             </div>
         </section>
         
         <section class="features">
             <div class="container">
-                <h2>Why Choose Us?</h2>
+                <h2>Why Coffee Lovers Choose Us</h2>
                 <div class="features-grid">
                     <div class="feature">
-                        <div class="feature-icon">⭐</div>
-                        <h3>Quality Service</h3>
-                        <p>We deliver the highest quality service to all our customers.</p>
+                        <div class="feature-icon">☕</div>
+                        <h3>Premium Beans</h3>
+                        <p>Sourced from the best coffee farms in Ethiopia, Colombia, and Brazil. Freshly roasted daily.</p>
                     </div>
                     <div class="feature">
-                        <div class="feature-icon">💰</div>
-                        <h3>Affordable Prices</h3>
-                        <p>Competitive pricing without compromising on quality.</p>
+                        <div class="feature-icon">🥐</div>
+                        <h3>Fresh Pastries</h3>
+                        <p>Baked fresh every morning. Croissants, muffins, cookies, and seasonal treats.</p>
                     </div>
                     <div class="feature">
-                        <div class="feature-icon">🏆</div>
-                        <h3>5+ Years Experience</h3>
-                        <p>Serving our community with excellence since [year].</p>
+                        <div class="feature-icon">📚</div>
+                        <h3>Cozy Atmosphere</h3>
+                        <p>Free WiFi, comfortable seating, and relaxing music. Perfect for work or catch-ups.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">❤️</div>
+                        <h3>Loyalty Program</h3>
+                        <p>Buy 10 coffees, get 1 free! Ask our barista about our loyalty card.</p>
                     </div>
                 </div>
             </div>
         </section>
         
-        <section class="about-preview">
+        <section class="featured-products">
             <div class="container">
-                <h2>About Our Business</h2>
-                <p>[Business Name] is a locally owned and operated business dedicated to providing exceptional [products/services] to the [city name] community. We take pride in our work and strive to exceed customer expectations every day.</p>
-                <a href="about.html" class="btn btn-secondary">Learn More →</a>
+                <h2>Customer Favorites</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="images/coffee-1.jpg" alt="Signature Latte" onerror="this.src='https://placehold.co/400x300?text=Signature+Latte'">
+                        <h3>Signature Latte</h3>
+                        <p>Velvety smooth espresso with steamed milk and our secret caramel drizzle.</p>
+                        <span class="price">$4.50</span>
+                    </div>
+                    <div class="product-card">
+                        <img src="images/coffee-2.jpg" alt="Cold Brew" onerror="this.src='https://placehold.co/400x300?text=Cold+Brew'">
+                        <h3>Nitro Cold Brew</h3>
+                        <p>Steeped for 24 hours, served cold with natural sweetness.</p>
+                        <span class="price">$5.00</span>
+                    </div>
+                    <div class="product-card">
+                        <img src="images/pastry-1.jpg" alt="Chocolate Croissant" onerror="this.src='https://placehold.co/400x300?text=Chocolate+Croissant'">
+                        <h3>Double Chocolate Croissant</h3>
+                        <p>Buttery, flaky, and loaded with rich dark chocolate.</p>
+                        <span class="price">$3.75</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="testimonials">
+            <div class="container">
+                <h2>What Our Customers Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial">
+                        <div class="stars">★★★★★</div>
+                        <p>"Best coffee in town! The atmosphere is amazing and the staff is super friendly."</p>
+                        <h4>- Sarah M.</h4>
+                    </div>
+                    <div class="testimonial">
+                        <div class="stars">★★★★★</div>
+                        <p>"Their cold brew is incredible. I come here every morning before work!"</p>
+                        <h4>- David K.</h4>
+                    </div>
+                    <div class="testimonial">
+                        <div class="stars">★★★★★</div>
+                        <p>"Perfect spot for remote work. Great WiFi, amazing coffee, and delicious pastries."</p>
+                        <h4>- Jessica L.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="hours-banner">
+            <div class="container">
+                <div class="hours-content">
+                    <h2>Visit Us Today!</h2>
+                    <div class="hours-grid">
+                        <div class="hours-item">
+                            <span class="day">Monday - Friday</span>
+                            <span class="time">7:00 AM - 8:00 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span class="day">Saturday - Sunday</span>
+                            <span class="time">8:00 AM - 6:00 PM</span>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">Find Our Location →</a>
+                </div>
             </div>
         </section>
     </main>
@@ -79,24 +147,32 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <h3>[Business Name]</h3>
-                    <p>Serving [city name] and surrounding areas</p>
+                    <h3>☕ Java Bliss Cafe</h3>
+                    <p>Where every cup tells a story</p>
+                    <p>Serving the community since 2018</p>
                 </div>
                 <div class="footer-section">
-                    <h3>Contact</h3>
-                    <p>📞 [Phone Number]</p>
-                    <p>✉️ [Email Address]</p>
-                    <p>📍 [Full Address]</p>
+                    <h3>Contact Us</h3>
+                    <p>📞 (555) 123-4567</p>
+                    <p>✉️ hello@javablisscafe.com</p>
+                    <p>📍 123 Coffee Lane, Downtown</p>
                 </div>
                 <div class="footer-section">
-                    <h3>Hours</h3>
-                    <p>Mon-Fri: 9AM - 6PM</p>
-                    <p>Sat: 10AM - 4PM</p>
-                    <p>Sun: Closed</p>
+                    <h3>Follow Us</h3>
+                    <p>📱 Instagram: @javablisscafe</p>
+                    <p>📱 Facebook: JavaBlissCafe</p>
+                    <p>📱 Twitter: @javabliss</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="index.html">Home</a></p>
+                    <p><a href="about.html">About</a></p>
+                    <p><a href="menu.html">Menu</a></p>
+                    <p><a href="contact.html">Contact</a></p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 [Business Name]. All rights reserved.</p>
+                <p>&copy; 2024 Java Bliss Cafe. All rights reserved. | Crafted with ❤️ for coffee lovers</p>
             </div>
         </div>
     </footer>
