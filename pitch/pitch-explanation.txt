@@ -1,0 +1,39 @@
+PITCH EXPLANATION FOR [BUSINESS NAME]
+
+Business Name: [Insert business name]
+Business Type: [Restaurant/Salon/Gym/etc.]
+Owner Name: [Owner's name]
+Date: [Date of pitch]
+
+WEBSITE OVERVIEW:
+I built a professional 4-page website for [Business Name] including:
+- Homepage with hero section and service highlights
+- About page telling their story
+- Services page listing all offerings
+- Contact page with form, map, and business hours
+
+BUSINESS PROBLEM SOLVED:
+Before this website, [Business Name] had:
+- No online presence
+- Customers couldn't find their hours or location easily
+- No way to capture customer inquiries online
+- Losing potential customers to competitors with websites
+
+HOW THIS WEBSITE HELPS THEM GROW:
+1. Increased Visibility: Customers can now find them on Google search
+2. Lead Generation: Contact form captures customer inquiries 24/7
+3. Credibility: Professional website builds trust with potential customers
+4. Information Hub: Hours, location, services all in one place
+5. Mobile Friendly: Works on phones where most customers search
+
+PITCH SCRIPT (What I said to the owner):
+"Hi [Owner Name], I'm a web development intern and I built a free professional website for your business to help you get more customers online. Can I show you what I created?"
+
+[Show website on phone/laptop]
+
+"As you can see, customers can now find your hours, location, and services easily. The contact form lets people message you anytime. This will help you compete with other local businesses who already have websites. Would you like me to help you get this live?"
+
+OWNER RESPONSE:
+[Write what the owner said]
+
+WEBSITE LINK: [Insert deployed link]
